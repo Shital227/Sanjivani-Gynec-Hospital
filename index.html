@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareWell Women's Hospital</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=line-clamp"></script>
+
+    <style>
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  animation: scroll 30s linear infinite;
+}
+</style>
+
+    <!-- Tailwind Custom Theme -->
+    <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: 'rgb(186, 60, 133)',
+            darkblue: 'rgb(14, 25, 65)'
+          },
+          fontFamily: {
+            mont: ['Montserrat', 'sans-serif']
+          },
+          keyframes: {
+            fadeInUp: {
+              '0%': { opacity: 0, transform: 'translateY(30px)' },
+              '100%': { opacity: 1, transform: 'translateY(0)' }
+            }
+          },
+          animation: {
+            fadeUp: 'fadeInUp 0.8s ease 0.2s both'
+          }
+        }
+      }
+    }
+    
+  </script>
+  </head>
+
+  <body class="bg-white text-gray-700 font-mont">
+
+    <!-- ================= HEADER ================= -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+        <div class="flex items-center gap-3">
+          <img src="logo.png" class="h-20 w-20">
+        </div>
+
+        <nav
+          class="hidden md:flex items-center gap-8 font-medium text-darkblue font-semibold">
+          <a href="#home" class="hover:text-primary transition">Home</a>
+          <a href="#about" class="hover:text-primary transition">About</a>
+          <a href="#services" class="hover:text-primary transition">Services</a>
+          <a href="#doctors" class="hover:text-primary transition">Doctors</a>
+          <a href="#contact" class="hover:text-primary transition">Contact</a>
+        </nav>
+
+        <a href="#contact"
+          class="bg-primary text-white px-6 py-2 rounded-full font-semibold hover:opacity-90 transition">
+          Book Appointment
+        </a>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <!-- HERO SECTION -->
+    <section id="home"
+      class="relative w-full h-[85vh] flex items-center text-white overflow-hidden">
+
+      <!-- Background Image -->
+      <div class="absolute inset-0">
+        <img
+          src="hero.png"
+          alt="Gynaecology hospital"
+          class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/50"></div>
+      </div>
+
+      <!-- Content Container -->
+      <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+
+        <div class="max-w-xl">
+
+          <h3
+            class="uppercase tracking-widest text-lg mb-3 text-[rgb(186,60,133)] font-semibold">
+            GYNECOLOGY
+          </h3>
+
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight mb-6">
+            We want you to experience birthing with lots of love!
+          </h1>
+
+          <p class="text-lg text-gray-200 leading-relaxed">
+            It is a long established fact that a reader will be distracted by
+            the
+            readable content of a page when looking at its layout.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= HERO ================= -->
+    <section id="about" class="py-20">
+      <div
+        class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+
+        <div>
+          <h4
+            class="animate-fadeUp text-primary uppercase font-semibold text-lg mb-3">
+            Women’s Health Care
+          </h4>
+
+          <h1
+            class="text-4xl md:text-5xl font-bold text-darkblue leading-tight animate-fadeUp">
+            Compassionate Care for Every Stage of Womanhood
+          </h1>
+
+          <p class="mt-6 text-lg animate-fadeUp">
+            Expert maternity care, advanced treatments, and personalized support
+            for women’s health in a safe and caring environment.
+          </p>
+
+          <div class="mt-8 flex gap-4 animate-fadeUp">
+            <a href="#contact"
+              class="bg-primary text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition shadow-lg">
+              Book Appointment
+            </a>
+            <a href="#services"
+              class="border border-primary text-primary px-8 py-3 rounded-full font-semibold hover:bg-primary hover:text-white transition">
+              Our Services
+            </a>
+          </div>
+        </div>
+
+        <img
+          src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=800"
+          class="rounded-2xl shadow-xl animate-fadeUp">
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-20 bg-gray-50">
+
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Section Heading -->
+        <div class="text-center mb-14">
+          <h2 class="text-4xl font-bold mb-4 text-darkbg-darkblue">
+            Our Services
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            We provide complete women's healthcare with compassion, expertise,
+            and advanced medical support for every stage of life.
+          </p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="flex flex-wrap -mx-3">
+
+          <!-- CARD 1 -->
+          <div class="xl:w-1/4 md:w-1/2 w-full px-3 mb-7.5 wow fadeInUp">
+            <div
+              class="group bg-white rounded-3xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+
+              <img
+                src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?q=80&w=800"
+                class="w-full h-56 object-cover">
+
+              <div
+                class="p-6 transition duration-300 group-hover:bg-darkblue group-hover:text-white">
+                <h3 class="text-xl font-semibold mb-2">Family Planning</h3>
+                <p
+                  class="text-gray-600 group-hover:text-gray-200 mb-4 line-clamp-2">
+                  Personalized family planning solutions to support your
+                  reproductive health decisions.
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="xl:w-1/4 md:w-1/2 w-full px-3 mb-7.5 wow fadeInUp">
+            <div
+              class="group bg-white rounded-3xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+
+              <img
+                src="https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=800"
+                class="w-full h-56 object-cover">
+
+              <div
+                class="p-6 transition duration-300 group-hover:bg-darkblue group-hover:text-white">
+                <h3 class="text-xl font-semibold mb-2">Gynaecology</h3>
+                <p
+                  class="text-gray-600 group-hover:text-gray-200 mb-4 line-clamp-2">
+                  Comprehensive diagnosis and treatment for all women’s health
+                  conditions.
+                </p>
+               
+              </div>
+
+            </div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="xl:w-1/4 md:w-1/2 w-full px-3 mb-7.5 wow fadeInUp">
+            <div
+              class="group bg-white rounded-3xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+
+              <img
+                src="https://images.unsplash.com/photo-1550831107-1553da8c8464?q=80&w=800"
+                class="w-full h-56 object-cover">
+
+              <div
+                class="p-6 transition duration-300 group-hover:bg-darkblue group-hover:text-white">
+                <h3 class="text-xl font-semibold mb-2">Prenatal Ultrasound</h3>
+                <p
+                  class="text-gray-600 group-hover:text-gray-200 mb-4 line-clamp-2">
+                  Advanced imaging to monitor your baby’s development throughout
+                  pregnancy.
+                </p>
+               
+              </div>
+
+            </div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="xl:w-1/4 md:w-1/2 w-full px-3 mb-7.5 wow fadeInUp">
+            <div
+              class="group bg-white rounded-3xl shadow-lg overflow-hidden transition duration-300 hover:shadow-2xl">
+
+              <img
+                src="https://images.unsplash.com/photo-1579154204601-01588f351e67?q=80&w=800"
+                class="w-full h-56 object-cover">
+
+              <div
+                class="p-6 transition duration-300 group-hover:bg-darkblue group-hover:text-white">
+                <h3 class="text-xl font-semibold mb-2">Fertility Medication</h3>
+                <p
+                  class="text-gray-600 group-hover:text-gray-200 mb-4 line-clamp-2">
+                  Expert fertility treatments and medications to support
+                  conception.
+                </p>
+              
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services" class="py-20 bg-pink-50">
+      <div class="max-w-7xl mx-auto px-6 text-center">
+        <h4
+          class="animate-fadeUp text-primary uppercase font-semibold text-lg">Our
+          Services</h4>
+        <h2 class="text-3xl font-bold text-darkblue mt-3">Comprehensive
+          Healthcare Solutions</h2>
+
+        <div class="mt-12 grid md:grid-cols-3 gap-8">
+
+          <div
+            class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition">
+            <h3 class="text-xl font-semibold text-darkblue">Pregnancy Care</h3>
+            <p class="mt-3">Complete antenatal and postnatal care for a healthy
+              pregnancy journey.</p>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition">
+            <h3 class="text-xl font-semibold text-darkblue">Infertility
+              Treatment</h3>
+            <p class="mt-3">Advanced fertility treatments with expert medical
+              support.</p>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-2 transition">
+            <h3 class="text-xl font-semibold text-darkblue">Ultrasound &
+              Diagnostics</h3>
+            <p class="mt-3">Modern diagnostic services with accurate and timely
+              results.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+     <!-- ================= DOCTORS ================= -->
+    <section id="doctors" class="py-16 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4">
+
+        <div class="flex flex-col md:flex-row items-center gap-10">
+
+          <!-- LEFT — Doctor Image -->
+          <div class="md:w-1/2 w-full flex justify-center">
+            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2"
+              alt="Doctor"
+              class="rounded-3xl shadow-xl w-full max-w-md object-cover">
+          </div>
+
+          <!-- RIGHT — Doctor Content -->
+          <div class="md:w-1/2 w-full">
+
+            <h2 class="text-3xl font-bold text-gray-800 mb-4">
+              Meet Our Specialist
+            </h2>
+
+            <h3 class="text-2xl font-semibold text-darkblue">
+              Dr. Your Doctor Name
+            </h3>
+
+            <p class="text-pink-600 font-medium mt-1">
+              MBBS, MD (Gynecologist)
+            </p>
+
+            <p class="text-gray-600 mt-4 leading-relaxed">
+              With over 10+ years of experience in women’s health and pregnancy
+              care,
+              our doctor is dedicated to providing compassionate, safe, and
+              advanced
+              medical support for every stage of motherhood.
+            </p>
+
+            <!-- What Doctor Says -->
+            <div
+              class="bg-white rounded-2xl shadow-md p-6 mt-6 border-l-4 border-pink-500">
+              <h4 class="text-lg font-semibold text-gray-800 mb-2">
+                What Doctor Says
+              </h4>
+
+              <p class="text-gray-600 italic leading-relaxed">
+                “Every mother deserves personalized care, emotional support,
+                and a safe environment throughout pregnancy. My mission is to
+                make your journey to motherhood healthy, confident, and joyful.”
+              </p>
+            </div>
+
+            <!-- Button -->
+            <a href="#contact"
+              class="inline-block mt-6 px-8 py-3 rounded-xl font-semibold text-white
+                          bg-[rgb(14,25,65)] hover:bg-[rgb(10,18,50)] transition">
+              Book Appointment
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PREGNANCY TIMELINE SECTION -->
+    <section class="py-24 bg-white">
+
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold text-[rgb(14,25,65)] mb-4">
+            Taking Care Of You And Your Baby
+          </h2>
+          <p class="text-xl font-semibold text-[rgb(186,60,133)]">
+            Pregnancy Timeline
+          </p>
+        </div>
+
+        <!-- Timeline -->
+        <div class="grid md:grid-cols-4 gap-8 relative">
+
+          <!-- STEP 1 -->
+          <div
+            class="group text-center bg-gray-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300">
+            <div class="w-16 h-16 mx-auto mb-5 flex items-center justify-center 
+                    bg-[rgb(186,60,133)] text-white rounded-full text-xl font-bold">
+              1
+            </div>
+
+            <h3 class="font-semibold text-lg mb-2 text-[rgb(14,25,65)]">
+              First Trimester
+            </h3>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Early development begins. Regular checkups ensure healthy growth
+              and proper care.
+            </p>
+          </div>
+
+          <!-- STEP 2 -->
+          <div
+            class="group text-center bg-gray-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300">
+            <div class="w-16 h-16 mx-auto mb-5 flex items-center justify-center 
+                    bg-[rgb(186,60,133)] text-white rounded-full text-xl font-bold">
+              2
+            </div>
+
+            <h3 class="font-semibold text-lg mb-2 text-[rgb(14,25,65)]">
+              Second Trimester
+            </h3>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Baby growth accelerates. Ultrasounds help monitor development and
+              health.
+            </p>
+          </div>
+
+          <!-- STEP 3 -->
+          <div
+            class="group text-center bg-gray-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300">
+            <div class="w-16 h-16 mx-auto mb-5 flex items-center justify-center 
+                    bg-[rgb(186,60,133)] text-white rounded-full text-xl font-bold">
+              3
+            </div>
+
+            <h3 class="font-semibold text-lg mb-2 text-[rgb(14,25,65)]">
+              Third Trimester
+            </h3>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Preparing for birth. Close monitoring ensures safe delivery
+              planning.
+            </p>
+          </div>
+
+          <!-- STEP 4 -->
+          <div
+            class="group text-center bg-gray-50 rounded-3xl p-8 shadow-sm hover:shadow-xl transition duration-300">
+            <div class="w-16 h-16 mx-auto mb-5 flex items-center justify-center 
+                    bg-[rgb(186,60,133)] text-white rounded-full text-xl font-bold">
+              4
+            </div>
+
+            <h3 class="font-semibold text-lg mb-2 text-[rgb(14,25,65)]">
+              Delivery & Care
+            </h3>
+
+            <p class="text-gray-600 text-sm leading-relaxed">
+              Safe childbirth with expert medical care and post-delivery
+              support.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PREGNANCY TIMELINE -->
+    <section class="py-24 bg-gray-50 ">
+
+      <div class="max-w-6xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-20">
+          <h2 class="text-4xl font-bold text-[rgb(14,25,65)] mb-3">
+            Taking Care Of You And Your Baby
+          </h2>
+          <p class="text-lg font-semibold text-[rgb(186,60,133)]">
+            Pregnancy Timeline
+          </p>
+        </div>
+
+        <!-- Timeline wrapper -->
+        <div class="relative">
+
+          <!-- Center Line -->
+          <div class="absolute left-1/2 top-0 bottom-0 w-1 
+                  bg-pink-200 transform -translate-x-1/2">
+          </div>
+
+          <!-- STEP 1 -->
+          <div class="relative mb-16 flex items-center justify-between">
+
+            <div class="w-5/12 text-right pr-10">
+              <h3 class="text-xl font-semibold text-[rgb(14,25,65)] mb-2">
+                First Trimester
+              </h3>
+              <p class="text-gray-600">
+                Early development begins. Regular checkups help monitor baby
+                growth.
+              </p>
+            </div>
+
+            <div class="z-10 w-14 h-14 flex items-center justify-center 
+                    rounded-full bg-[rgb(186,60,133)] text-white font-bold shadow-lg">
+              1
+            </div>
+
+            <div class="w-5/12"></div>
+          </div>
+
+          <!-- STEP 2 -->
+          <div class="relative mb-16 flex items-center justify-between">
+
+            <div class="w-5/12"></div>
+
+            <div class="z-10 w-14 h-14 flex items-center justify-center 
+                    rounded-full bg-[rgb(186,60,133)] text-white font-bold shadow-lg">
+              2
+            </div>
+
+            <div class="w-5/12 pl-10">
+              <h3 class="text-xl font-semibold text-[rgb(14,25,65)] mb-2">
+                Second Trimester
+              </h3>
+              <p class="text-gray-600">
+                Baby grows rapidly. Ultrasound scans ensure healthy development.
+              </p>
+            </div>
+          </div>
+
+          <!-- STEP 3 -->
+          <div class="relative mb-16 flex items-center justify-between">
+
+            <div class="w-5/12 text-right pr-10">
+              <h3 class="text-xl font-semibold text-[rgb(14,25,65)] mb-2">
+                Third Trimester
+              </h3>
+              <p class="text-gray-600">
+                Preparing for delivery with close monitoring and medical care.
+              </p>
+            </div>
+
+            <div class="z-10 w-14 h-14 flex items-center justify-center 
+                    rounded-full bg-[rgb(186,60,133)] text-white font-bold shadow-lg">
+              3
+            </div>
+
+            <div class="w-5/12"></div>
+          </div>
+
+          <!-- STEP 4 -->
+          <div class="relative flex items-center justify-between">
+
+            <div class="w-5/12"></div>
+
+            <div class="z-10 w-14 h-14 flex items-center justify-center 
+                    rounded-full bg-[rgb(186,60,133)] text-white font-bold shadow-lg">
+              4
+            </div>
+
+            <div class="w-5/12 pl-10">
+              <h3 class="text-xl font-semibold text-[rgb(14,25,65)] mb-2">
+                Delivery & Care
+              </h3>
+              <p class="text-gray-600">
+                Safe childbirth with expert doctors and post-delivery support.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="py-24 bg-white">
+
+      <div class="max-w-4xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-14">
+          <h2 class="text-4xl font-bold text-[rgb(14,25,65)] mb-3">
+            Frequently Asked Questions
+          </h2>
+          <p class="text-gray-600">
+            Get answers to common questions about pregnancy, care, and
+            treatments.
+          </p>
+        </div>
+
+        <!-- FAQ Items -->
+        <div class="space-y-4">
+
+          <!-- Item 1 -->
+          <div class="border border-gray-200 rounded-2xl overflow-hidden">
+            <button onclick="toggleFAQ(1)"
+              class="w-full flex justify-between items-center p-6 text-left font-semibold text-[rgb(14,25,65)] hover:bg-gray-50">
+              When should I schedule my first prenatal visit?
+              <span id="icon1" class="text-[rgb(186,60,133)] text-xl">+</span>
+            </button>
+            <div id="faq1" class="hidden px-6 pb-6 text-gray-600">
+              Your first prenatal visit is usually recommended around 6 to 8
+              weeks of pregnancy
+              to ensure proper monitoring and early care.
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="border border-gray-200 rounded-2xl overflow-hidden">
+            <button onclick="toggleFAQ(2)"
+              class="w-full flex justify-between items-center p-6 text-left font-semibold text-[rgb(14,25,65)] hover:bg-gray-50">
+              How often are ultrasound scans needed?
+              <span id="icon2" class="text-[rgb(186,60,133)] text-xl">+</span>
+            </button>
+            <div id="faq2" class="hidden px-6 pb-6 text-gray-600">
+              Most pregnancies include 2 to 3 routine ultrasounds, but
+              additional scans
+              may be recommended based on medical needs.
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="border border-gray-200 rounded-2xl overflow-hidden">
+            <button onclick="toggleFAQ(3)"
+              class="w-full flex justify-between items-center p-6 text-left font-semibold text-[rgb(14,25,65)] hover:bg-gray-50">
+              What services do you offer for fertility treatment?
+              <span id="icon3" class="text-[rgb(186,60,133)] text-xl">+</span>
+            </button>
+            <div id="faq3" class="hidden px-6 pb-6 text-gray-600">
+              We provide fertility evaluations, medication support, ovulation
+              monitoring,
+              and personalized treatment plans.
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="border border-gray-200 rounded-2xl overflow-hidden">
+            <button onclick="toggleFAQ(4)"
+              class="w-full flex justify-between items-center p-6 text-left font-semibold text-[rgb(14,25,65)] hover:bg-gray-50">
+              Do you provide post-delivery care?
+              <span id="icon4" class="text-[rgb(186,60,133)] text-xl">+</span>
+            </button>
+            <div id="faq4" class="hidden px-6 pb-6 text-gray-600">
+              Yes, we offer complete postnatal care including recovery
+              monitoring,
+              breastfeeding support, and newborn health guidance.
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- TESTIMONIALS AUTO SLIDER -->
+    <section class="py-24 bg-gray-50 overflow-hidden">
+
+      <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-14">
+          <h2 class="text-4xl font-bold text-[rgb(14,25,65)] mb-3">
+            Testimonials
+          </h2>
+
+          <div class="flex items-center justify-center gap-3">
+            <span class="text-2xl font-semibold text-[rgb(14,25,65)]">4.9</span>
+            <div class="text-yellow-400">★★★★★</div>
+            <span class="text-gray-600">Google Reviews</span>
+          </div>
+        </div>
+
+        <!-- Slider Wrapper -->
+        <div class="relative overflow-hidden">
+
+          <!-- Sliding Track -->
+          <div
+            class="flex gap-8 animate-scroll hover:[animation-play-state:paused] mb-5">
+
+            <!-- CARD -->
+            <div class="min-w-[350px] bg-white p-8 rounded-3xl shadow-lg">
+              <div class="flex items-center gap-4 mb-4">
+                <img src="https://randomuser.me/api/portraits/women/32.jpg"
+                  class="w-14 h-14 rounded-full object-cover">
+                <div>
+                  <h4 class="font-semibold text-[rgb(14,25,65)]">Neha Patel</h4>
+                  <div class="text-yellow-400 text-sm">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-gray-600">
+                The doctors are extremely caring and professional. My pregnancy
+                journey
+                was smooth and well supported.
+              </p>
+            </div>
+
+            <!-- CARD -->
+            <div class="min-w-[350px] bg-white p-8 rounded-3xl shadow-lg">
+              <div class="flex items-center gap-4 mb-4">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg"
+                  class="w-14 h-14 rounded-full object-cover">
+                <div>
+                  <h4 class="font-semibold text-[rgb(14,25,65)]">Priya Shah</h4>
+                  <div class="text-yellow-400 text-sm">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-gray-600">
+                Excellent facilities and very supportive staff. The care during
+                delivery
+                was outstanding.
+              </p>
+            </div>
+
+            <!-- CARD -->
+            <div class="min-w-[350px] bg-white p-8 rounded-3xl shadow-lg">
+              <div class="flex items-center gap-4 mb-4">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg"
+                  class="w-14 h-14 rounded-full object-cover">
+                <div>
+                  <h4 class="font-semibold text-[rgb(14,25,65)]">Riya Mehta</h4>
+                  <div class="text-yellow-400 text-sm">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-gray-600">
+                Very clean hospital with modern equipment. Doctors explain
+                everything
+                clearly and make patients feel comfortable.
+              </p>
+            </div>
+
+            <!-- DUPLICATE cards for seamless loop -->
+            <div class="min-w-[350px] bg-white p-8 rounded-3xl shadow-lg">
+              <div class="flex items-center gap-4 mb-4">
+                <img src="https://randomuser.me/api/portraits/women/32.jpg"
+                  class="w-14 h-14 rounded-full object-cover">
+                <div>
+                  <h4 class="font-semibold text-[rgb(14,25,65)]">Neha Patel</h4>
+                  <div class="text-yellow-400 text-sm">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-gray-600">
+                The doctors are extremely caring and professional. My pregnancy
+                journey
+                was smooth and well supported.
+              </p>
+            </div>
+
+            <div class="min-w-[350px] bg-white p-8 rounded-3xl shadow-lg">
+              <div class="flex items-center gap-4 mb-4">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg"
+                  class="w-14 h-14 rounded-full object-cover">
+                <div>
+                  <h4 class="font-semibold text-[rgb(14,25,65)]">Priya Shah</h4>
+                  <div class="text-yellow-400 text-sm">★★★★★</div>
+                </div>
+              </div>
+              <p class="text-gray-600">
+                Excellent facilities and very supportive staff. The care during
+                delivery
+                was outstanding.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Google Button -->
+        <div class="text-center mt-12">
+          <a href="#"
+            class="inline-flex items-center gap-3 bg-[rgb(186,60,133)] text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition">
+
+            <!-- Google Icon -->
+            <svg width="20" height="20" viewBox="0 0 48 48">
+              <path fill="#FFC107"
+                d="M43.6 20.5H42V20H24v8h11.3C33.7 32.6 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3 0 5.7 1.1 7.8 2.9l5.7-5.7C33.6 6.1 29.1 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.3-.4-3.5z" />
+            </svg>
+
+            View All Google Reviews
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIAL CAROUSEL -->
+    <section class="py-24 bg-gray-50">
+
+      <div class="max-w-5xl mx-auto px-6">
+
+        <!-- Heading -->
+        <div class="text-center mb-12">
+          <h2 class="text-4xl font-bold text-[rgb(14,25,65)] mb-3">
+            Testimonials
+          </h2>
+          <div class="text-yellow-400 text-lg">★★★★★</div>
+          <p class="text-gray-600">Google Reviews</p>
+        </div>
+
+        <!-- Carousel -->
+        <div class="relative overflow-hidden rounded-3xl shadow-xl bg-white">
+
+          <!-- Slides container -->
+          <div id="carouselTrack"
+            class="flex transition-transform duration-700">
+
+            <!-- Slide 1 -->
+            <div class="min-w-full p-10 text-center">
+              <img src="https://randomuser.me/api/portraits/women/32.jpg"
+                class="w-16 h-16 rounded-full mx-auto mb-4">
+              <h4 class="font-semibold text-[rgb(14,25,65)]">Neha Patel</h4>
+              <div class="text-yellow-400 mb-3">★★★★★</div>
+              <p class="text-gray-600 max-w-xl mx-auto">
+                The doctors are extremely caring and professional.
+                My pregnancy journey was smooth and well supported.
+              </p>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="min-w-full p-10 text-center">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg"
+                class="w-16 h-16 rounded-full mx-auto mb-4">
+              <h4 class="font-semibold text-[rgb(14,25,65)]">Priya Shah</h4>
+              <div class="text-yellow-400 mb-3">★★★★★</div>
+              <p class="text-gray-600 max-w-xl mx-auto">
+                Excellent facilities and supportive staff.
+                The care during delivery was outstanding.
+              </p>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="min-w-full p-10 text-center">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg"
+                class="w-16 h-16 rounded-full mx-auto mb-4">
+              <h4 class="font-semibold text-[rgb(14,25,65)]">Riya Mehta</h4>
+              <div class="text-yellow-400 mb-3">★★★★★</div>
+              <p class="text-gray-600 max-w-xl mx-auto">
+                Very clean hospital with modern equipment.
+                Doctors explain everything clearly.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="py-20 bg-pink-50">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <h4
+          class="animate-fadeUp text-primary uppercase font-semibold text-lg">Testimonials</h4>
+        <h2 class="text-3xl font-bold text-darkblue mt-3">What Our Patients
+          Say</h2>
+
+        <div class="mt-10 bg-white p-8 rounded-2xl shadow-lg">
+          <p class="text-lg italic">
+            “The doctors and staff were incredibly supportive throughout my
+            pregnancy. Highly recommended hospital for maternity care.”
+          </p>
+          <p class="mt-4 font-semibold text-primary">– Riya Shah</p>
+        </div>
+      </div>
+    </section>
+
+   
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="py-20">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+
+        <div>
+          <h4
+            class="animate-fadeUp text-primary uppercase font-semibold text-lg">Contact
+            Us</h4>
+          <h2 class="text-3xl font-bold text-darkblue mt-3">Book an
+            Appointment</h2>
+
+          <form class="mt-6 space-y-4">
+            <input type="text" placeholder="Your Name"
+              class="w-full border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary">
+            <input type="email" placeholder="Email"
+              class="w-full border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary">
+            <input type="tel" placeholder="Phone"
+              class="w-full border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary">
+            <textarea placeholder="Message" rows="4"
+              class="w-full border rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+
+            <button
+              class="bg-primary text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 shadow-lg">
+              Submit
+            </button>
+          </form>
+        </div>
+
+        <div>
+          <iframe class="w-full h-full rounded-2xl shadow-xl"
+            src="https://maps.google.com/maps?q=Ahmedabad&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+
+      </div>
+    </section>
+
+
+    <footer class="bg-darkblue text-white pt-14 pb-6 rounded-t-3xl">
+
+      <div class="max-w-7xl mx-auto px-4">
+
+        <div class="grid md:grid-cols-4 gap-10">
+
+          <div>
+            <h3 class="text-2xl font-bold mb-4">
+              Your Hospital Name
+            </h3>
+
+            <p class="text-gray-300 leading-relaxed">
+              Providing compassionate and advanced gynecology and maternity
+              care for women at every stage of life. Your health and comfort
+              are our top priority.
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+
+            <ul class="space-y-2 text-gray-300">
+              <li><a href="#home"
+                  class="hover:text-pink-400 transition">Home</a></li>
+              <li><a href="#about" class="hover:text-pink-400 transition">About
+                  Us</a></li>
+              <li><a href="#services"
+                  class="hover:text-pink-400 transition">Services</a></li>
+              <li><a href="#doctors"
+                  class="hover:text-pink-400 transition">Doctor</a></li>
+              <li><a href="#contact"
+                  class="hover:text-pink-400 transition">Contact</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-semibold mb-4">Contact Us</h4>
+
+            <p class="text-gray-300 mb-2">
+              📍 123 Care Street,<br>
+              Ahmedabad, Gujarat, India
+            </p>
+
+            <p class="text-gray-300">
+              📞 +91 98765 43210
+            </p>
+
+            <p class="text-gray-300 mt-1">
+              ✉ info@hospital.com
+            </p>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-semibold mb-4">Opening Hours</h4>
+
+            <ul class="space-y-2 text-gray-300">
+              <li>Mon - Fri : 9:00 AM - 7:00 PM</li>
+              <li>Saturday : 9:00 AM - 5:00 PM</li>
+              <li>Sunday : Emergency Only</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div
+          class="border-t border-gray-700 mt-10 pt-5 text-center text-gray-400 text-sm">
+          © 2025 Your Hospital Name. All Rights Reserved.
+        </div>
+
+      </div>
+
+    </footer>
+
+    <script>
+function toggleFAQ(num) {
+  const content = document.getElementById("faq" + num);
+  const icon = document.getElementById("icon" + num);
+
+  content.classList.toggle("hidden");
+  icon.textContent = content.classList.contains("hidden") ? "+" : "−";
+}
+</script>
+
+    <script>
+const track = document.getElementById("carouselTrack");
+const slides = document.querySelectorAll("#carouselTrack > div");
+
+let index = 0;
+
+function moveSlide() {
+  index++;
+  if (index >= slides.length) index = 0;
+  track.style.transform = `translateX(-${index * 100}%)`;
+}
+
+setInterval(moveSlide, 3000); // change every 3 seconds
+</script>
+
+  </body>
+</html>
